@@ -1,0 +1,25 @@
+{
+"voice": "ru-RU-DmitryNeural",
+"items": {
+"v46d4a936": {
+"f": "audio/bsb-7/ru/v46d4a936.mp3",
+"h": "0c491431fb7d",
+"d": 3.05
+},
+"v94263a20": {
+"f": "audio/bsb-7/ru/v94263a20.mp3",
+"h": "8458d044fdfa",
+"d": 5.81
+},
+"v1603bae5": {
+"f": "audio/bsb-7/ru/v1603bae5.mp3",
+"h": "56acebe07e5d",
+"d": 4.08
+},
+"va391b2fb": {
+"f": "audio/bsb-7/ru/va391b2fb.mp3",
+"h": "00cedc7db8c1",
+"d": 3.17
+}
+}
+}
