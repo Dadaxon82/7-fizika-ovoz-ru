@@ -1,0 +1,335 @@
+{
+"voice": "ru-RU-DmitryNeural",
+"items": {
+"v941097c5": {
+"f": "audio/masala-4-3/ru/v941097c5.mp3",
+"h": "8700a784ad15",
+"d": 8.64
+},
+"v43c7d185": {
+"f": "audio/masala-4-3/ru/v43c7d185.mp3",
+"h": "803ff7feb74a",
+"d": 2.47
+},
+"v31532a42": {
+"f": "audio/masala-4-3/ru/v31532a42.mp3",
+"h": "93af09043d71",
+"d": 20.71
+},
+"v9e122ed0": {
+"f": "audio/masala-4-3/ru/v9e122ed0.mp3",
+"h": "2d9025567a74",
+"d": 5.18
+},
+"v893187ed": {
+"f": "audio/masala-4-3/ru/v893187ed.mp3",
+"h": "8963b2363357",
+"d": 6.05
+},
+"va31b1a67": {
+"f": "audio/masala-4-3/ru/va31b1a67.mp3",
+"h": "0db8f58fbb5d",
+"d": 6.72
+},
+"v1a526cad": {
+"f": "audio/masala-4-3/ru/v1a526cad.mp3",
+"h": "68d5f088eef8",
+"d": 2.71
+},
+"vfad7afd3": {
+"f": "audio/masala-4-3/ru/vfad7afd3.mp3",
+"h": "e548fb3114e1",
+"d": 4.9
+},
+"v891e68f6": {
+"f": "audio/masala-4-3/ru/v891e68f6.mp3",
+"h": "11a8b85cfb92",
+"d": 9.17
+},
+"v558181d9": {
+"f": "audio/masala-4-3/ru/v558181d9.mp3",
+"h": "175f19d94206",
+"d": 5.04
+},
+"v8ba0b2d4": {
+"f": "audio/masala-4-3/ru/v8ba0b2d4.mp3",
+"h": "9d5059d765ce",
+"d": 8.74
+},
+"v1965ab7d": {
+"f": "audio/masala-4-3/ru/v1965ab7d.mp3",
+"h": "1e876cdbaae7",
+"d": 4.92
+},
+"v179a4a5f": {
+"f": "audio/masala-4-3/ru/v179a4a5f.mp3",
+"h": "e02ac5a6504c",
+"d": 4.08
+},
+"v26686d56": {
+"f": "audio/masala-4-3/ru/v26686d56.mp3",
+"h": "05b9a2f034d4",
+"d": 5.52
+},
+"v94c22cdf": {
+"f": "audio/masala-4-3/ru/v94c22cdf.mp3",
+"h": "0f01d5d32a39",
+"d": 5.86
+},
+"vb06faafb": {
+"f": "audio/masala-4-3/ru/vb06faafb.mp3",
+"h": "0cbb504688a7",
+"d": 3.19
+},
+"v07edf47d": {
+"f": "audio/masala-4-3/ru/v07edf47d.mp3",
+"h": "a6b15d8ada22",
+"d": 8.18
+},
+"v58321703": {
+"f": "audio/masala-4-3/ru/v58321703.mp3",
+"h": "ce22f34208be",
+"d": 4.58
+},
+"v613d7bb7": {
+"f": "audio/masala-4-3/ru/v613d7bb7.mp3",
+"h": "44f6993c2c3a",
+"d": 10.61
+},
+"vea63f461": {
+"f": "audio/masala-4-3/ru/vea63f461.mp3",
+"h": "c37f83810fd7",
+"d": 9.46
+},
+"v41d63d70": {
+"f": "audio/masala-4-3/ru/v41d63d70.mp3",
+"h": "84f582570030",
+"d": 3.94
+},
+"vc22892f4": {
+"f": "audio/masala-4-3/ru/vc22892f4.mp3",
+"h": "e319e5d3157f",
+"d": 14.76
+},
+"vcd409a2c": {
+"f": "audio/masala-4-3/ru/vcd409a2c.mp3",
+"h": "9a099f4c1cf6",
+"d": 4.75
+},
+"vfec0108e": {
+"f": "audio/masala-4-3/ru/vfec0108e.mp3",
+"h": "47433865b06e",
+"d": 7.51
+},
+"v71ac626f": {
+"f": "audio/masala-4-3/ru/v71ac626f.mp3",
+"h": "e999e384dd44",
+"d": 9.19
+},
+"va2e3e015": {
+"f": "audio/masala-4-3/ru/va2e3e015.mp3",
+"h": "78a3dfa1986f",
+"d": 4.99
+},
+"v1f83fa16": {
+"f": "audio/masala-4-3/ru/v1f83fa16.mp3",
+"h": "cd480cd6510f",
+"d": 8.5
+},
+"v05483ed3": {
+"f": "audio/masala-4-3/ru/v05483ed3.mp3",
+"h": "5e126ffec20a",
+"d": 4.99
+},
+"v98299789": {
+"f": "audio/masala-4-3/ru/v98299789.mp3",
+"h": "5500e4b23c28",
+"d": 6.55
+},
+"v99ccebaf": {
+"f": "audio/masala-4-3/ru/v99ccebaf.mp3",
+"h": "79e693c801be",
+"d": 2.81
+},
+"v3c29679c": {
+"f": "audio/masala-4-3/ru/v3c29679c.mp3",
+"h": "3ebdd01137e9",
+"d": 11.95
+},
+"v8f9cb25f": {
+"f": "audio/masala-4-3/ru/v8f9cb25f.mp3",
+"h": "019731579d61",
+"d": 3.77
+},
+"va1e598f4": {
+"f": "audio/masala-4-3/ru/va1e598f4.mp3",
+"h": "26779ac24f2c",
+"d": 4.34
+},
+"v7aafc10e": {
+"f": "audio/masala-4-3/ru/v7aafc10e.mp3",
+"h": "a9dad5d2c40b",
+"d": 12.72
+},
+"v8929ccaf": {
+"f": "audio/masala-4-3/ru/v8929ccaf.mp3",
+"h": "d49609fdc6dd",
+"d": 9.53
+},
+"v2bcf474f": {
+"f": "audio/masala-4-3/ru/v2bcf474f.mp3",
+"h": "a89e0f9dc99b",
+"d": 12.53
+},
+"v80f6e8f1": {
+"f": "audio/masala-4-3/ru/v80f6e8f1.mp3",
+"h": "66786d8ca797",
+"d": 4.78
+},
+"v9b516d5b": {
+"f": "audio/masala-4-3/ru/v9b516d5b.mp3",
+"h": "2700dac6e0d6",
+"d": 6.77
+},
+"vf760a5c5": {
+"f": "audio/masala-4-3/ru/vf760a5c5.mp3",
+"h": "1225fbb54a88",
+"d": 5.76
+},
+"v4e13f03c": {
+"f": "audio/masala-4-3/ru/v4e13f03c.mp3",
+"h": "83d025cc5c58",
+"d": 4.3
+},
+"v43bc2635": {
+"f": "audio/masala-4-3/ru/v43bc2635.mp3",
+"h": "c39b88c2b6df",
+"d": 4.66
+},
+"v194174d6": {
+"f": "audio/masala-4-3/ru/v194174d6.mp3",
+"h": "d3aa454a45e3",
+"d": 7.1
+},
+"ve2b48b0a": {
+"f": "audio/masala-4-3/ru/ve2b48b0a.mp3",
+"h": "0b92950b2478",
+"d": 16.15
+},
+"v2d323a4e": {
+"f": "audio/masala-4-3/ru/v2d323a4e.mp3",
+"h": "fa4543a50ae1",
+"d": 3.07
+},
+"vded2db2d": {
+"f": "audio/masala-4-3/ru/vded2db2d.mp3",
+"h": "68092aebc995",
+"d": 2.69
+},
+"v5f2fee03": {
+"f": "audio/masala-4-3/ru/v5f2fee03.mp3",
+"h": "876c04bbc337",
+"d": 2.42
+},
+"v3167460c": {
+"f": "audio/masala-4-3/ru/v3167460c.mp3",
+"h": "50cf4c60069e",
+"d": 7.25
+},
+"va542425b": {
+"f": "audio/masala-4-3/ru/va542425b.mp3",
+"h": "6c53ec6c75f0",
+"d": 11.38
+},
+"v11ece206": {
+"f": "audio/masala-4-3/ru/v11ece206.mp3",
+"h": "e5c4496ad4b4",
+"d": 3.94
+},
+"va7cce54a": {
+"f": "audio/masala-4-3/ru/va7cce54a.mp3",
+"h": "9b875c52602e",
+"d": 20.76
+},
+"v62cb7a46": {
+"f": "audio/masala-4-3/ru/v62cb7a46.mp3",
+"h": "3ed8158bf9e5",
+"d": 4.06
+},
+"v24529e40": {
+"f": "audio/masala-4-3/ru/v24529e40.mp3",
+"h": "4db394861d1e",
+"d": 4.32
+},
+"v1187f91f": {
+"f": "audio/masala-4-3/ru/v1187f91f.mp3",
+"h": "cd1d46593d3e",
+"d": 18.02
+},
+"v8f9f07fa": {
+"f": "audio/masala-4-3/ru/v8f9f07fa.mp3",
+"h": "045329c42bf6",
+"d": 4.2
+},
+"v734481c7": {
+"f": "audio/masala-4-3/ru/v734481c7.mp3",
+"h": "b2971e18c02d",
+"d": 10.8
+},
+"vcd813a68": {
+"f": "audio/masala-4-3/ru/vcd813a68.mp3",
+"h": "01cac1c35f45",
+"d": 17.35
+},
+"vdf22149a": {
+"f": "audio/masala-4-3/ru/vdf22149a.mp3",
+"h": "b129ea6e8910",
+"d": 2.95
+},
+"v85fdb65a": {
+"f": "audio/masala-4-3/ru/v85fdb65a.mp3",
+"h": "6803f0ec46b8",
+"d": 7.58
+},
+"v16e08c6e": {
+"f": "audio/masala-4-3/ru/v16e08c6e.mp3",
+"h": "bb1abde97796",
+"d": 13.75
+},
+"vc501365d": {
+"f": "audio/masala-4-3/ru/vc501365d.mp3",
+"h": "7ab57578d44f",
+"d": 12.94
+},
+"v87bcfafd": {
+"f": "audio/masala-4-3/ru/v87bcfafd.mp3",
+"h": "248bc0c64ac0",
+"d": 10.97
+},
+"vf0c9a75f": {
+"f": "audio/masala-4-3/ru/vf0c9a75f.mp3",
+"h": "5b4001a0c5f1",
+"d": 10.82
+},
+"v60f7135b": {
+"f": "audio/masala-4-3/ru/v60f7135b.mp3",
+"h": "b88610e80579",
+"d": 9.74
+},
+"vca67794a": {
+"f": "audio/masala-4-3/ru/vca67794a.mp3",
+"h": "e4db9216b8d4",
+"d": 2.52
+},
+"va7503b80": {
+"f": "audio/masala-4-3/ru/va7503b80.mp3",
+"h": "ae6a66e22605",
+"d": 5.4
+},
+"vbea06fd4": {
+"f": "audio/masala-4-3/ru/vbea06fd4.mp3",
+"h": "67fb2d13aebc",
+"d": 2.45
+}
+}
+}
