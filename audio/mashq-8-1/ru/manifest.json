@@ -1,4 +1,360 @@
 {
 "voice": "ru-RU-DmitryNeural",
-"items": {}
+"items": {
+"v776a2069": {
+"f": "audio/mashq-8-1/ru/v776a2069.mp3",
+"h": "73031b7f22e8",
+"d": 3.24
+},
+"v2dd2e4b1": {
+"f": "audio/mashq-8-1/ru/v2dd2e4b1.mp3",
+"h": "bcd6e4a34574",
+"d": 6.65
+},
+"v593b337a": {
+"f": "audio/mashq-8-1/ru/v593b337a.mp3",
+"h": "2fdbce58dad3",
+"d": 2.78
+},
+"v1ff152a3": {
+"f": "audio/mashq-8-1/ru/v1ff152a3.mp3",
+"h": "8185684c6e8e",
+"d": 3.65
+},
+"vdd25b78d": {
+"f": "audio/mashq-8-1/ru/vdd25b78d.mp3",
+"h": "146d61e2d5e7",
+"d": 7.03
+},
+"v33f2f94d": {
+"f": "audio/mashq-8-1/ru/v33f2f94d.mp3",
+"h": "06710b48d3d9",
+"d": 8.52
+},
+"v931fad11": {
+"f": "audio/mashq-8-1/ru/v931fad11.mp3",
+"h": "97cdc6d8a7be",
+"d": 3.02
+},
+"v8efda1f8": {
+"f": "audio/mashq-8-1/ru/v8efda1f8.mp3",
+"h": "3388b30a00aa",
+"d": 5.88
+},
+"v806392f9": {
+"f": "audio/mashq-8-1/ru/v806392f9.mp3",
+"h": "38a03a9de8a9",
+"d": 7.22
+},
+"v30f5c81b": {
+"f": "audio/mashq-8-1/ru/v30f5c81b.mp3",
+"h": "29bd962c13bd",
+"d": 9.17
+},
+"v9b62e969": {
+"f": "audio/mashq-8-1/ru/v9b62e969.mp3",
+"h": "afd367fd8b35",
+"d": 3.94
+},
+"vb9d0e5a8": {
+"f": "audio/mashq-8-1/ru/vb9d0e5a8.mp3",
+"h": "3d60158df83a",
+"d": 2.47
+},
+"v6af95e0a": {
+"f": "audio/mashq-8-1/ru/v6af95e0a.mp3",
+"h": "0939c80645a5",
+"d": 3.02
+},
+"v21ee74a6": {
+"f": "audio/mashq-8-1/ru/v21ee74a6.mp3",
+"h": "3db75aa6eea6",
+"d": 3.65
+},
+"v22cd0c65": {
+"f": "audio/mashq-8-1/ru/v22cd0c65.mp3",
+"h": "01e7dc1411ff",
+"d": 1.87
+},
+"vca618798": {
+"f": "audio/mashq-8-1/ru/vca618798.mp3",
+"h": "49bb9a3fc2c9",
+"d": 22.99
+},
+"vb8d23694": {
+"f": "audio/mashq-8-1/ru/vb8d23694.mp3",
+"h": "2ea0ba85db78",
+"d": 2.54
+},
+"v6dc14257": {
+"f": "audio/mashq-8-1/ru/v6dc14257.mp3",
+"h": "ba6998c9f747",
+"d": 4.46
+},
+"v360fa763": {
+"f": "audio/mashq-8-1/ru/v360fa763.mp3",
+"h": "2f267eef0a6c",
+"d": 7.22
+},
+"vd73a0eaa": {
+"f": "audio/mashq-8-1/ru/vd73a0eaa.mp3",
+"h": "4f40c3a048eb",
+"d": 2.47
+},
+"v34cb7412": {
+"f": "audio/mashq-8-1/ru/v34cb7412.mp3",
+"h": "39f078adbe57",
+"d": 2.38
+},
+"v96b44964": {
+"f": "audio/mashq-8-1/ru/v96b44964.mp3",
+"h": "463c535b3a07",
+"d": 2.28
+},
+"v6498ae51": {
+"f": "audio/mashq-8-1/ru/v6498ae51.mp3",
+"h": "a3a1a8a02748",
+"d": 2.26
+},
+"v6432d0d0": {
+"f": "audio/mashq-8-1/ru/v6432d0d0.mp3",
+"h": "b4f4430a6cb9",
+"d": 4.63
+},
+"v02f4a8fc": {
+"f": "audio/mashq-8-1/ru/v02f4a8fc.mp3",
+"h": "7901274fca25",
+"d": 7.94
+},
+"vd2bc870b": {
+"f": "audio/mashq-8-1/ru/vd2bc870b.mp3",
+"h": "e5bcc530c438",
+"d": 6.86
+},
+"v1fa064fe": {
+"f": "audio/mashq-8-1/ru/v1fa064fe.mp3",
+"h": "70776f26381b",
+"d": 5.57
+},
+"v528d0565": {
+"f": "audio/mashq-8-1/ru/v528d0565.mp3",
+"h": "7e81a1a8ebc8",
+"d": 5.02
+},
+"v4cf93c76": {
+"f": "audio/mashq-8-1/ru/v4cf93c76.mp3",
+"h": "a60af84e981a",
+"d": 4.58
+},
+"v946cabe7": {
+"f": "audio/mashq-8-1/ru/v946cabe7.mp3",
+"h": "af7d2e3b3dcc",
+"d": 11.93
+},
+"v56161daf": {
+"f": "audio/mashq-8-1/ru/v56161daf.mp3",
+"h": "57888487eb3a",
+"d": 6.17
+},
+"va5819277": {
+"f": "audio/mashq-8-1/ru/va5819277.mp3",
+"h": "3ede410a57fc",
+"d": 4.25
+},
+"v2f19cc59": {
+"f": "audio/mashq-8-1/ru/v2f19cc59.mp3",
+"h": "f7224075ddca",
+"d": 7.61
+},
+"v7f763924": {
+"f": "audio/mashq-8-1/ru/v7f763924.mp3",
+"h": "69245bdf0704",
+"d": 6.17
+},
+"vb4a128d1": {
+"f": "audio/mashq-8-1/ru/vb4a128d1.mp3",
+"h": "fc38a4b69a1d",
+"d": 7.2
+},
+"v39224f68": {
+"f": "audio/mashq-8-1/ru/v39224f68.mp3",
+"h": "ab867e07fb1a",
+"d": 5.28
+},
+"v2b0c4e6f": {
+"f": "audio/mashq-8-1/ru/v2b0c4e6f.mp3",
+"h": "027af2e06882",
+"d": 5.88
+},
+"v21cb27b5": {
+"f": "audio/mashq-8-1/ru/v21cb27b5.mp3",
+"h": "c9c04e731ed1",
+"d": 13.15
+},
+"v83f4fe8c": {
+"f": "audio/mashq-8-1/ru/v83f4fe8c.mp3",
+"h": "2159908f934e",
+"d": 3.14
+},
+"v3d2e756b": {
+"f": "audio/mashq-8-1/ru/v3d2e756b.mp3",
+"h": "6e1e6ea7bf83",
+"d": 4.87
+},
+"v73c03f15": {
+"f": "audio/mashq-8-1/ru/v73c03f15.mp3",
+"h": "c48378c52912",
+"d": 4.03
+},
+"vd66f70f9": {
+"f": "audio/mashq-8-1/ru/vd66f70f9.mp3",
+"h": "de577ef7c803",
+"d": 4.68
+},
+"va7277287": {
+"f": "audio/mashq-8-1/ru/va7277287.mp3",
+"h": "f61e85a9393a",
+"d": 3.98
+},
+"v3f9450c8": {
+"f": "audio/mashq-8-1/ru/v3f9450c8.mp3",
+"h": "d185f1b4e4ae",
+"d": 5.5
+},
+"ve4f77332": {
+"f": "audio/mashq-8-1/ru/ve4f77332.mp3",
+"h": "90c74bac7278",
+"d": 3.84
+},
+"v67d49feb": {
+"f": "audio/mashq-8-1/ru/v67d49feb.mp3",
+"h": "d3ff6bce40d2",
+"d": 10.22
+},
+"vfc86385d": {
+"f": "audio/mashq-8-1/ru/vfc86385d.mp3",
+"h": "8a8788e38b0c",
+"d": 10.39
+},
+"vf0277e96": {
+"f": "audio/mashq-8-1/ru/vf0277e96.mp3",
+"h": "719d2764edbb",
+"d": 11.78
+},
+"v3b1a79dc": {
+"f": "audio/mashq-8-1/ru/v3b1a79dc.mp3",
+"h": "919658f7a376",
+"d": 6.0
+},
+"v4ad6d883": {
+"f": "audio/mashq-8-1/ru/v4ad6d883.mp3",
+"h": "4509685f2072",
+"d": 11.83
+},
+"ved0748dc": {
+"f": "audio/mashq-8-1/ru/ved0748dc.mp3",
+"h": "5ebdf480cd15",
+"d": 2.71
+},
+"v7d27604c": {
+"f": "audio/mashq-8-1/ru/v7d27604c.mp3",
+"h": "798ce075d7e1",
+"d": 12.91
+},
+"vb31124e5": {
+"f": "audio/mashq-8-1/ru/vb31124e5.mp3",
+"h": "ef3dbf59bb7d",
+"d": 4.2
+},
+"v5a66e5fb": {
+"f": "audio/mashq-8-1/ru/v5a66e5fb.mp3",
+"h": "82727f794eee",
+"d": 4.66
+},
+"v406799ac": {
+"f": "audio/mashq-8-1/ru/v406799ac.mp3",
+"h": "d732eb885f90",
+"d": 19.15
+},
+"v50c0aafb": {
+"f": "audio/mashq-8-1/ru/v50c0aafb.mp3",
+"h": "2ae36f150d1f",
+"d": 2.66
+},
+"v882c82eb": {
+"f": "audio/mashq-8-1/ru/v882c82eb.mp3",
+"h": "d43cdeea7f64",
+"d": 10.75
+},
+"vbac7c31a": {
+"f": "audio/mashq-8-1/ru/vbac7c31a.mp3",
+"h": "b628735a9d2a",
+"d": 4.78
+},
+"v11f6d1ea": {
+"f": "audio/mashq-8-1/ru/v11f6d1ea.mp3",
+"h": "40b95b78503d",
+"d": 7.08
+},
+"v92abbdfd": {
+"f": "audio/mashq-8-1/ru/v92abbdfd.mp3",
+"h": "00c3dc10fa06",
+"d": 13.32
+},
+"vcb578ad4": {
+"f": "audio/mashq-8-1/ru/vcb578ad4.mp3",
+"h": "80bcf8e1ebf0",
+"d": 3.17
+},
+"vb6800d06": {
+"f": "audio/mashq-8-1/ru/vb6800d06.mp3",
+"h": "f7b661ee5aa3",
+"d": 9.19
+},
+"v24fd7887": {
+"f": "audio/mashq-8-1/ru/v24fd7887.mp3",
+"h": "3e26875f194f",
+"d": 2.38
+},
+"v58f6fa42": {
+"f": "audio/mashq-8-1/ru/v58f6fa42.mp3",
+"h": "77c8f189b796",
+"d": 12.19
+},
+"vcd35e06a": {
+"f": "audio/mashq-8-1/ru/vcd35e06a.mp3",
+"h": "2cab0c3ad24d",
+"d": 7.34
+},
+"v8267a79c": {
+"f": "audio/mashq-8-1/ru/v8267a79c.mp3",
+"h": "6475fcb3edbd",
+"d": 6.62
+},
+"vfd194512": {
+"f": "audio/mashq-8-1/ru/vfd194512.mp3",
+"h": "d1e867ae8c5f",
+"d": 2.42
+},
+"v91ad3be4": {
+"f": "audio/mashq-8-1/ru/v91ad3be4.mp3",
+"h": "d45a2fafb19f",
+"d": 10.85
+},
+"v6e401fa7": {
+"f": "audio/mashq-8-1/ru/v6e401fa7.mp3",
+"h": "c9a3e287239d",
+"d": 7.15
+},
+"v7aa034de": {
+"f": "audio/mashq-8-1/ru/v7aa034de.mp3",
+"h": "89a4b0605070",
+"d": 12.29
+},
+"v3bb155db": {
+"f": "audio/mashq-8-1/ru/v3bb155db.mp3",
+"h": "a2efe7fa8afd",
+"d": 4.73
+}
+}
 }
