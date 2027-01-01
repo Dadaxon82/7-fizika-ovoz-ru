@@ -1,0 +1,1785 @@
+{
+"voice": "ru-RU-DmitryNeural",
+"items": {
+"vdd5aafdd": {
+"f": "audio/mavzu-3-5/ru/vdd5aafdd.mp3",
+"h": "a4d506988e29",
+"d": 3.96
+},
+"v94fe9718": {
+"f": "audio/mavzu-3-5/ru/v94fe9718.mp3",
+"h": "59ac92c59e60",
+"d": 6.65
+},
+"vaf49501a": {
+"f": "audio/mavzu-3-5/ru/vaf49501a.mp3",
+"h": "1adf8fb7d24a",
+"d": 3.05
+},
+"v18fa5eea": {
+"f": "audio/mavzu-3-5/ru/v18fa5eea.mp3",
+"h": "c960902c668a",
+"d": 2.59
+},
+"vc0bea0ff": {
+"f": "audio/mavzu-3-5/ru/vc0bea0ff.mp3",
+"h": "87c4c5ce9dd3",
+"d": 6.22
+},
+"vddc155f3": {
+"f": "audio/mavzu-3-5/ru/vddc155f3.mp3",
+"h": "fe226ef35aa7",
+"d": 10.85
+},
+"vaafb7422": {
+"f": "audio/mavzu-3-5/ru/vaafb7422.mp3",
+"h": "2c5d13dd0e75",
+"d": 4.34
+},
+"vb606b603": {
+"f": "audio/mavzu-3-5/ru/vb606b603.mp3",
+"h": "72194ffd87d4",
+"d": 2.66
+},
+"v2ba61982": {
+"f": "audio/mavzu-3-5/ru/v2ba61982.mp3",
+"h": "7d8324ad26eb",
+"d": 6.43
+},
+"v1ace830a": {
+"f": "audio/mavzu-3-5/ru/v1ace830a.mp3",
+"h": "6ce8ddc64d11",
+"d": 5.95
+},
+"v1e834366": {
+"f": "audio/mavzu-3-5/ru/v1e834366.mp3",
+"h": "a1d01a463834",
+"d": 7.87
+},
+"vcd219205": {
+"f": "audio/mavzu-3-5/ru/vcd219205.mp3",
+"h": "069fe6ec7b70",
+"d": 4.82
+},
+"vb9d0e5a8": {
+"f": "audio/mavzu-3-5/ru/vb9d0e5a8.mp3",
+"h": "3d60158df83a",
+"d": 2.47
+},
+"v5f50aa53": {
+"f": "audio/mavzu-3-5/ru/v5f50aa53.mp3",
+"h": "d93f1185abae",
+"d": 2.38
+},
+"v89795c7f": {
+"f": "audio/mavzu-3-5/ru/v89795c7f.mp3",
+"h": "a8821177dd80",
+"d": 3.17
+},
+"vabe1964b": {
+"f": "audio/mavzu-3-5/ru/vabe1964b.mp3",
+"h": "3a798564c2be",
+"d": 4.56
+},
+"v39c011a0": {
+"f": "audio/mavzu-3-5/ru/v39c011a0.mp3",
+"h": "65b986ad0c59",
+"d": 6.36
+},
+"v50ab6b49": {
+"f": "audio/mavzu-3-5/ru/v50ab6b49.mp3",
+"h": "3a41517c5ce5",
+"d": 12.79
+},
+"veb1019bd": {
+"f": "audio/mavzu-3-5/ru/veb1019bd.mp3",
+"h": "c0b3b2d4b87c",
+"d": 5.23
+},
+"ve93c80d0": {
+"f": "audio/mavzu-3-5/ru/ve93c80d0.mp3",
+"h": "64fe629ec606",
+"d": 2.35
+},
+"v1979fe9e": {
+"f": "audio/mavzu-3-5/ru/v1979fe9e.mp3",
+"h": "c8e2a2982a30",
+"d": 2.11
+},
+"v89002799": {
+"f": "audio/mavzu-3-5/ru/v89002799.mp3",
+"h": "a3c9cbdbd8bd",
+"d": 21.19
+},
+"v3e82a6c5": {
+"f": "audio/mavzu-3-5/ru/v3e82a6c5.mp3",
+"h": "07a5e11ff16d",
+"d": 2.5
+},
+"v81b1f384": {
+"f": "audio/mavzu-3-5/ru/v81b1f384.mp3",
+"h": "878b6b89fb72",
+"d": 6.79
+},
+"vf30a6f44": {
+"f": "audio/mavzu-3-5/ru/vf30a6f44.mp3",
+"h": "3877b9d6b012",
+"d": 10.22
+},
+"v3f6a73c8": {
+"f": "audio/mavzu-3-5/ru/v3f6a73c8.mp3",
+"h": "ace8990f572d",
+"d": 9.86
+},
+"vc0ae26b5": {
+"f": "audio/mavzu-3-5/ru/vc0ae26b5.mp3",
+"h": "dfc6af75b98e",
+"d": 11.21
+},
+"v88f8eb13": {
+"f": "audio/mavzu-3-5/ru/v88f8eb13.mp3",
+"h": "3d8e19704bd4",
+"d": 10.58
+},
+"ved98ad55": {
+"f": "audio/mavzu-3-5/ru/ved98ad55.mp3",
+"h": "6feff0d0f422",
+"d": 2.14
+},
+"v48222294": {
+"f": "audio/mavzu-3-5/ru/v48222294.mp3",
+"h": "28979f467918",
+"d": 24.94
+},
+"vd1da56cb": {
+"f": "audio/mavzu-3-5/ru/vd1da56cb.mp3",
+"h": "b104ee16b15d",
+"d": 9.46
+},
+"vd8d34bd2": {
+"f": "audio/mavzu-3-5/ru/vd8d34bd2.mp3",
+"h": "72dcf0c44cb3",
+"d": 15.86
+},
+"v7d0f2d87": {
+"f": "audio/mavzu-3-5/ru/v7d0f2d87.mp3",
+"h": "c2596337bacb",
+"d": 2.16
+},
+"v10720419": {
+"f": "audio/mavzu-3-5/ru/v10720419.mp3",
+"h": "e0c09b974a74",
+"d": 30.79
+},
+"vb183bf83": {
+"f": "audio/mavzu-3-5/ru/vb183bf83.mp3",
+"h": "dd1a1222222f",
+"d": 7.2
+},
+"v01fe69a1": {
+"f": "audio/mavzu-3-5/ru/v01fe69a1.mp3",
+"h": "0dea9c2e345b",
+"d": 1.99
+},
+"v2e0eeb3d": {
+"f": "audio/mavzu-3-5/ru/v2e0eeb3d.mp3",
+"h": "4d621392f421",
+"d": 13.37
+},
+"v6bc9baf3": {
+"f": "audio/mavzu-3-5/ru/v6bc9baf3.mp3",
+"h": "a21f5f31f580",
+"d": 2.78
+},
+"v66d625d7": {
+"f": "audio/mavzu-3-5/ru/v66d625d7.mp3",
+"h": "d73a886c3b6c",
+"d": 22.06
+},
+"v7ac2767b": {
+"f": "audio/mavzu-3-5/ru/v7ac2767b.mp3",
+"h": "eee500da6e4c",
+"d": 7.9
+},
+"v6cd54753": {
+"f": "audio/mavzu-3-5/ru/v6cd54753.mp3",
+"h": "4c6ec31d94a1",
+"d": 5.3
+},
+"v4b42032e": {
+"f": "audio/mavzu-3-5/ru/v4b42032e.mp3",
+"h": "532c46e0343a",
+"d": 5.04
+},
+"vfdfc440f": {
+"f": "audio/mavzu-3-5/ru/vfdfc440f.mp3",
+"h": "a1034d3db26f",
+"d": 1.87
+},
+"vec4df469": {
+"f": "audio/mavzu-3-5/ru/vec4df469.mp3",
+"h": "1006c31f8a7c",
+"d": 1.87
+},
+"vf508de93": {
+"f": "audio/mavzu-3-5/ru/vf508de93.mp3",
+"h": "15da4a8a39a0",
+"d": 2.42
+},
+"v9e4eb1a7": {
+"f": "audio/mavzu-3-5/ru/v9e4eb1a7.mp3",
+"h": "178eecbe0c7a",
+"d": 30.17
+},
+"v79b67892": {
+"f": "audio/mavzu-3-5/ru/v79b67892.mp3",
+"h": "d93466d0142c",
+"d": 5.4
+},
+"v217f7805": {
+"f": "audio/mavzu-3-5/ru/v217f7805.mp3",
+"h": "a33d246805bd",
+"d": 3.6
+},
+"vffff356f": {
+"f": "audio/mavzu-3-5/ru/vffff356f.mp3",
+"h": "016502c2062c",
+"d": 27.77
+},
+"vf6a6c565": {
+"f": "audio/mavzu-3-5/ru/vf6a6c565.mp3",
+"h": "e421441338da",
+"d": 2.18
+},
+"v127af7b6": {
+"f": "audio/mavzu-3-5/ru/v127af7b6.mp3",
+"h": "139da55330e5",
+"d": 10.68
+},
+"v5ccc3bc6": {
+"f": "audio/mavzu-3-5/ru/v5ccc3bc6.mp3",
+"h": "4d7a2c0c874d",
+"d": 3.86
+},
+"vc3838f50": {
+"f": "audio/mavzu-3-5/ru/vc3838f50.mp3",
+"h": "d7efea866aee",
+"d": 4.06
+},
+"vd9efd91c": {
+"f": "audio/mavzu-3-5/ru/vd9efd91c.mp3",
+"h": "1d853fdd93cd",
+"d": 22.7
+},
+"vbe0cb986": {
+"f": "audio/mavzu-3-5/ru/vbe0cb986.mp3",
+"h": "77d59d3dbf4d",
+"d": 3.1
+},
+"v2a11f781": {
+"f": "audio/mavzu-3-5/ru/v2a11f781.mp3",
+"h": "bc1f78ffff57",
+"d": 6.12
+},
+"vf31e73a7": {
+"f": "audio/mavzu-3-5/ru/vf31e73a7.mp3",
+"h": "c2df5d3b54ea",
+"d": 10.9
+},
+"vb68c6bf8": {
+"f": "audio/mavzu-3-5/ru/vb68c6bf8.mp3",
+"h": "85ec292a3152",
+"d": 12.79
+},
+"veba9104e": {
+"f": "audio/mavzu-3-5/ru/veba9104e.mp3",
+"h": "cdec24c1aaf5",
+"d": 9.17
+},
+"vb7d22191": {
+"f": "audio/mavzu-3-5/ru/vb7d22191.mp3",
+"h": "efe28ad2cbc4",
+"d": 13.51
+},
+"vb2057503": {
+"f": "audio/mavzu-3-5/ru/vb2057503.mp3",
+"h": "9f39e66987f7",
+"d": 5.06
+},
+"v060fdd8e": {
+"f": "audio/mavzu-3-5/ru/v060fdd8e.mp3",
+"h": "ed41f43bd4c0",
+"d": 15.36
+},
+"vc7331ffc": {
+"f": "audio/mavzu-3-5/ru/vc7331ffc.mp3",
+"h": "c28d20eaa155",
+"d": 4.3
+},
+"v8bc732d2": {
+"f": "audio/mavzu-3-5/ru/v8bc732d2.mp3",
+"h": "7598d61dd8e5",
+"d": 12.41
+},
+"v6eac650f": {
+"f": "audio/mavzu-3-5/ru/v6eac650f.mp3",
+"h": "41d45bd14d5e",
+"d": 5.88
+},
+"vdf4f7a8e": {
+"f": "audio/mavzu-3-5/ru/vdf4f7a8e.mp3",
+"h": "de20caf8c4d3",
+"d": 8.02
+},
+"vf32a8297": {
+"f": "audio/mavzu-3-5/ru/vf32a8297.mp3",
+"h": "54c4c2bffbc9",
+"d": 11.18
+},
+"va4c6fa23": {
+"f": "audio/mavzu-3-5/ru/va4c6fa23.mp3",
+"h": "91e94474ab5e",
+"d": 4.3
+},
+"vfe361cc9": {
+"f": "audio/mavzu-3-5/ru/vfe361cc9.mp3",
+"h": "60f4a511a7d6",
+"d": 2.59
+},
+"v9d41d69c": {
+"f": "audio/mavzu-3-5/ru/v9d41d69c.mp3",
+"h": "53d1d8b412e5",
+"d": 2.69
+},
+"vb905e34a": {
+"f": "audio/mavzu-3-5/ru/vb905e34a.mp3",
+"h": "74293c5f119f",
+"d": 11.06
+},
+"v71e7baed": {
+"f": "audio/mavzu-3-5/ru/v71e7baed.mp3",
+"h": "6b0d1f4ebcfd",
+"d": 11.21
+},
+"v08ba42cd": {
+"f": "audio/mavzu-3-5/ru/v08ba42cd.mp3",
+"h": "98888cdac54b",
+"d": 7.44
+},
+"vf873087c": {
+"f": "audio/mavzu-3-5/ru/vf873087c.mp3",
+"h": "1fd92c0e189c",
+"d": 14.71
+},
+"v150a4f2a": {
+"f": "audio/mavzu-3-5/ru/v150a4f2a.mp3",
+"h": "98396643ccb6",
+"d": 6.86
+},
+"v4d092d4a": {
+"f": "audio/mavzu-3-5/ru/v4d092d4a.mp3",
+"h": "7c6156a1d744",
+"d": 11.38
+},
+"vb0cda319": {
+"f": "audio/mavzu-3-5/ru/vb0cda319.mp3",
+"h": "acf344df2255",
+"d": 6.55
+},
+"vc68b02b0": {
+"f": "audio/mavzu-3-5/ru/vc68b02b0.mp3",
+"h": "8290c6c15d09",
+"d": 5.33
+},
+"v49b0f8f6": {
+"f": "audio/mavzu-3-5/ru/v49b0f8f6.mp3",
+"h": "50a63bdb7bd4",
+"d": 7.03
+},
+"vc93cff95": {
+"f": "audio/mavzu-3-5/ru/vc93cff95.mp3",
+"h": "4ba1c1467a9b",
+"d": 5.04
+},
+"vdeb732a2": {
+"f": "audio/mavzu-3-5/ru/vdeb732a2.mp3",
+"h": "1412fea16bd6",
+"d": 3.19
+},
+"v34952ea5": {
+"f": "audio/mavzu-3-5/ru/v34952ea5.mp3",
+"h": "a3de535f8568",
+"d": 2.57
+},
+"vd834660b": {
+"f": "audio/mavzu-3-5/ru/vd834660b.mp3",
+"h": "27fb96ed3c87",
+"d": 2.74
+},
+"v9e259d87": {
+"f": "audio/mavzu-3-5/ru/v9e259d87.mp3",
+"h": "fbd2ae81fd26",
+"d": 10.18
+},
+"ve987e3db": {
+"f": "audio/mavzu-3-5/ru/ve987e3db.mp3",
+"h": "6cb7d028cc09",
+"d": 7.9
+},
+"v42813dfe": {
+"f": "audio/mavzu-3-5/ru/v42813dfe.mp3",
+"h": "2ee351239b6a",
+"d": 13.37
+},
+"v8642b605": {
+"f": "audio/mavzu-3-5/ru/v8642b605.mp3",
+"h": "6411f5da0e28",
+"d": 7.44
+},
+"vf326640c": {
+"f": "audio/mavzu-3-5/ru/vf326640c.mp3",
+"h": "38fde58a3329",
+"d": 11.04
+},
+"v4dd40ca4": {
+"f": "audio/mavzu-3-5/ru/v4dd40ca4.mp3",
+"h": "f739b7a459a1",
+"d": 10.75
+},
+"v42b715c8": {
+"f": "audio/mavzu-3-5/ru/v42b715c8.mp3",
+"h": "1ab85feadb89",
+"d": 5.66
+},
+"ve8d0e74c": {
+"f": "audio/mavzu-3-5/ru/ve8d0e74c.mp3",
+"h": "0ca8d26efbb6",
+"d": 6.14
+},
+"v7d1d6904": {
+"f": "audio/mavzu-3-5/ru/v7d1d6904.mp3",
+"h": "0009368c6440",
+"d": 7.1
+},
+"v4b2aa3de": {
+"f": "audio/mavzu-3-5/ru/v4b2aa3de.mp3",
+"h": "c1aa91cf954a",
+"d": 2.45
+},
+"v32d28120": {
+"f": "audio/mavzu-3-5/ru/v32d28120.mp3",
+"h": "860b87dfeb65",
+"d": 2.47
+},
+"ve2f384b0": {
+"f": "audio/mavzu-3-5/ru/ve2f384b0.mp3",
+"h": "a9d91b41ecef",
+"d": 2.18
+},
+"v151e59ae": {
+"f": "audio/mavzu-3-5/ru/v151e59ae.mp3",
+"h": "63a2043ef444",
+"d": 2.93
+},
+"v254e8a44": {
+"f": "audio/mavzu-3-5/ru/v254e8a44.mp3",
+"h": "62f68c4c984b",
+"d": 8.86
+},
+"v5cad7479": {
+"f": "audio/mavzu-3-5/ru/v5cad7479.mp3",
+"h": "c989067cc93b",
+"d": 5.4
+},
+"v08f372e8": {
+"f": "audio/mavzu-3-5/ru/v08f372e8.mp3",
+"h": "476a56659752",
+"d": 16.2
+},
+"va906c363": {
+"f": "audio/mavzu-3-5/ru/va906c363.mp3",
+"h": "a32da4270c9f",
+"d": 6.05
+},
+"vc1d93317": {
+"f": "audio/mavzu-3-5/ru/vc1d93317.mp3",
+"h": "4b140f86d101",
+"d": 10.39
+},
+"v58a19689": {
+"f": "audio/mavzu-3-5/ru/v58a19689.mp3",
+"h": "36aef011731f",
+"d": 10.42
+},
+"v67677130": {
+"f": "audio/mavzu-3-5/ru/v67677130.mp3",
+"h": "7091f4d65495",
+"d": 3.24
+},
+"vb3341f42": {
+"f": "audio/mavzu-3-5/ru/vb3341f42.mp3",
+"h": "75f190840664",
+"d": 12.24
+},
+"vc2998a4a": {
+"f": "audio/mavzu-3-5/ru/vc2998a4a.mp3",
+"h": "6c6efd07c95d",
+"d": 5.81
+},
+"vc24173f8": {
+"f": "audio/mavzu-3-5/ru/vc24173f8.mp3",
+"h": "f892940a6e6d",
+"d": 20.59
+},
+"vb7867667": {
+"f": "audio/mavzu-3-5/ru/vb7867667.mp3",
+"h": "d2775f0930e7",
+"d": 14.11
+},
+"v9b7515bc": {
+"f": "audio/mavzu-3-5/ru/v9b7515bc.mp3",
+"h": "4c169d71a90e",
+"d": 3.62
+},
+"vfb8f7403": {
+"f": "audio/mavzu-3-5/ru/vfb8f7403.mp3",
+"h": "c56c260b7aca",
+"d": 12.26
+},
+"v5735f07d": {
+"f": "audio/mavzu-3-5/ru/v5735f07d.mp3",
+"h": "fae3fe93eb1e",
+"d": 2.88
+},
+"v213de5d9": {
+"f": "audio/mavzu-3-5/ru/v213de5d9.mp3",
+"h": "468d3b08e728",
+"d": 5.69
+},
+"v4e0b35b7": {
+"f": "audio/mavzu-3-5/ru/v4e0b35b7.mp3",
+"h": "a27781ff4c97",
+"d": 3.26
+},
+"v0ff3707e": {
+"f": "audio/mavzu-3-5/ru/v0ff3707e.mp3",
+"h": "3e96ed21dd73",
+"d": 4.15
+},
+"v80491e81": {
+"f": "audio/mavzu-3-5/ru/v80491e81.mp3",
+"h": "0107905c3b44",
+"d": 4.06
+},
+"v0757aeab": {
+"f": "audio/mavzu-3-5/ru/v0757aeab.mp3",
+"h": "2e3afad8cc13",
+"d": 17.95
+},
+"v17ef986b": {
+"f": "audio/mavzu-3-5/ru/v17ef986b.mp3",
+"h": "6250c7373259",
+"d": 2.86
+},
+"v0c88a655": {
+"f": "audio/mavzu-3-5/ru/v0c88a655.mp3",
+"h": "faed9d74ceb3",
+"d": 5.23
+},
+"v04d55f58": {
+"f": "audio/mavzu-3-5/ru/v04d55f58.mp3",
+"h": "1ede582cfff8",
+"d": 10.51
+},
+"vf252a5b2": {
+"f": "audio/mavzu-3-5/ru/vf252a5b2.mp3",
+"h": "8e6abfe2d426",
+"d": 8.28
+},
+"v5e434811": {
+"f": "audio/mavzu-3-5/ru/v5e434811.mp3",
+"h": "13e7fa0885f6",
+"d": 9.05
+},
+"vc14444cd": {
+"f": "audio/mavzu-3-5/ru/vc14444cd.mp3",
+"h": "fdf3a3d52736",
+"d": 11.64
+},
+"v8ccefc36": {
+"f": "audio/mavzu-3-5/ru/v8ccefc36.mp3",
+"h": "4344ba16259d",
+"d": 11.81
+},
+"vde9d5881": {
+"f": "audio/mavzu-3-5/ru/vde9d5881.mp3",
+"h": "6dbd35d0a530",
+"d": 3.94
+},
+"v51d79356": {
+"f": "audio/mavzu-3-5/ru/v51d79356.mp3",
+"h": "30a00f2d338d",
+"d": 12.1
+},
+"v0df30f50": {
+"f": "audio/mavzu-3-5/ru/v0df30f50.mp3",
+"h": "bc0162c88d00",
+"d": 5.16
+},
+"v88c95ff0": {
+"f": "audio/mavzu-3-5/ru/v88c95ff0.mp3",
+"h": "c951167b2804",
+"d": 2.93
+},
+"v25b1cf06": {
+"f": "audio/mavzu-3-5/ru/v25b1cf06.mp3",
+"h": "1a92ac662a15",
+"d": 3.05
+},
+"v0d4fd684": {
+"f": "audio/mavzu-3-5/ru/v0d4fd684.mp3",
+"h": "e56182a7cd7a",
+"d": 3.67
+},
+"vc94db7c1": {
+"f": "audio/mavzu-3-5/ru/vc94db7c1.mp3",
+"h": "a58029e8b1cf",
+"d": 3.1
+},
+"v5f11a4c4": {
+"f": "audio/mavzu-3-5/ru/v5f11a4c4.mp3",
+"h": "45242f8eac21",
+"d": 6.53
+},
+"va6c05007": {
+"f": "audio/mavzu-3-5/ru/va6c05007.mp3",
+"h": "41fd32ce886b",
+"d": 5.33
+},
+"v0e4d1aee": {
+"f": "audio/mavzu-3-5/ru/v0e4d1aee.mp3",
+"h": "138d4597b292",
+"d": 4.15
+},
+"vdf8d8ca5": {
+"f": "audio/mavzu-3-5/ru/vdf8d8ca5.mp3",
+"h": "2fc4a0521b38",
+"d": 3.17
+},
+"v2e9e8538": {
+"f": "audio/mavzu-3-5/ru/v2e9e8538.mp3",
+"h": "6d512d81c53e",
+"d": 3.91
+},
+"v79b1422f": {
+"f": "audio/mavzu-3-5/ru/v79b1422f.mp3",
+"h": "5589815b0219",
+"d": 3.19
+},
+"v1c74e328": {
+"f": "audio/mavzu-3-5/ru/v1c74e328.mp3",
+"h": "996bad6038fa",
+"d": 9.72
+},
+"v8b3ed3ae": {
+"f": "audio/mavzu-3-5/ru/v8b3ed3ae.mp3",
+"h": "2298fff0ab47",
+"d": 5.59
+},
+"vc6240b18": {
+"f": "audio/mavzu-3-5/ru/vc6240b18.mp3",
+"h": "27b3b819ea97",
+"d": 3.31
+},
+"v281772c6": {
+"f": "audio/mavzu-3-5/ru/v281772c6.mp3",
+"h": "0b531a64c3d1",
+"d": 3.58
+},
+"v12255951": {
+"f": "audio/mavzu-3-5/ru/v12255951.mp3",
+"h": "e79904a86d80",
+"d": 3.34
+},
+"v0c3acda1": {
+"f": "audio/mavzu-3-5/ru/v0c3acda1.mp3",
+"h": "bc60e8d23cb6",
+"d": 2.52
+},
+"vff273418": {
+"f": "audio/mavzu-3-5/ru/vff273418.mp3",
+"h": "e07dc2bf830b",
+"d": 6.91
+},
+"v32428550": {
+"f": "audio/mavzu-3-5/ru/v32428550.mp3",
+"h": "5df3c0f2942b",
+"d": 10.82
+},
+"v7b81ab59": {
+"f": "audio/mavzu-3-5/ru/v7b81ab59.mp3",
+"h": "e98611b77636",
+"d": 4.27
+},
+"va8531b57": {
+"f": "audio/mavzu-3-5/ru/va8531b57.mp3",
+"h": "5370b49c7f26",
+"d": 3.77
+},
+"vb0e65baf": {
+"f": "audio/mavzu-3-5/ru/vb0e65baf.mp3",
+"h": "a7d8c67ec957",
+"d": 3.74
+},
+"v1d8c4098": {
+"f": "audio/mavzu-3-5/ru/v1d8c4098.mp3",
+"h": "01963bc4e3f9",
+"d": 4.87
+},
+"v764a5d3e": {
+"f": "audio/mavzu-3-5/ru/v764a5d3e.mp3",
+"h": "31573d7b2492",
+"d": 9.19
+},
+"vd7196f26": {
+"f": "audio/mavzu-3-5/ru/vd7196f26.mp3",
+"h": "209347a520a1",
+"d": 9.6
+},
+"v28d5761f": {
+"f": "audio/mavzu-3-5/ru/v28d5761f.mp3",
+"h": "adfc4acaefd6",
+"d": 3.36
+},
+"v8f3022aa": {
+"f": "audio/mavzu-3-5/ru/v8f3022aa.mp3",
+"h": "7db333391429",
+"d": 4.37
+},
+"v039d9f22": {
+"f": "audio/mavzu-3-5/ru/v039d9f22.mp3",
+"h": "62fa1b3b68a6",
+"d": 3.36
+},
+"vcda59cb4": {
+"f": "audio/mavzu-3-5/ru/vcda59cb4.mp3",
+"h": "2ad9bbde1c33",
+"d": 3.24
+},
+"v6726f53d": {
+"f": "audio/mavzu-3-5/ru/v6726f53d.mp3",
+"h": "390c9fd6c148",
+"d": 7.87
+},
+"v68ec6a42": {
+"f": "audio/mavzu-3-5/ru/v68ec6a42.mp3",
+"h": "70167d98c1f6",
+"d": 11.45
+},
+"v6ab4d6a1": {
+"f": "audio/mavzu-3-5/ru/v6ab4d6a1.mp3",
+"h": "836e22b53028",
+"d": 3.17
+},
+"v2bec3096": {
+"f": "audio/mavzu-3-5/ru/v2bec3096.mp3",
+"h": "0678f62945e6",
+"d": 2.98
+},
+"v7c8e4710": {
+"f": "audio/mavzu-3-5/ru/v7c8e4710.mp3",
+"h": "73e753778fad",
+"d": 3.02
+},
+"v97284eda": {
+"f": "audio/mavzu-3-5/ru/v97284eda.mp3",
+"h": "0cc9ab0c882c",
+"d": 3.89
+},
+"v701eb64e": {
+"f": "audio/mavzu-3-5/ru/v701eb64e.mp3",
+"h": "c7ef3e64d7ce",
+"d": 9.07
+},
+"va770bac4": {
+"f": "audio/mavzu-3-5/ru/va770bac4.mp3",
+"h": "cebb6492e3c8",
+"d": 10.54
+},
+"v49a93c5a": {
+"f": "audio/mavzu-3-5/ru/v49a93c5a.mp3",
+"h": "36d96559817e",
+"d": 2.95
+},
+"v17f1cb88": {
+"f": "audio/mavzu-3-5/ru/v17f1cb88.mp3",
+"h": "e6c71bde22d0",
+"d": 3.36
+},
+"v1cb42e14": {
+"f": "audio/mavzu-3-5/ru/v1cb42e14.mp3",
+"h": "84efd314a4a0",
+"d": 4.51
+},
+"v16dff695": {
+"f": "audio/mavzu-3-5/ru/v16dff695.mp3",
+"h": "ab6c5726de1f",
+"d": 3.19
+},
+"v6453c9bd": {
+"f": "audio/mavzu-3-5/ru/v6453c9bd.mp3",
+"h": "17e1f7214443",
+"d": 6.62
+},
+"vef2a0b23": {
+"f": "audio/mavzu-3-5/ru/vef2a0b23.mp3",
+"h": "4aa6a3ac024f",
+"d": 7.78
+},
+"v9be756fc": {
+"f": "audio/mavzu-3-5/ru/v9be756fc.mp3",
+"h": "c98a6d595102",
+"d": 3.58
+},
+"v9c7bd176": {
+"f": "audio/mavzu-3-5/ru/v9c7bd176.mp3",
+"h": "41819b5e60f5",
+"d": 4.01
+},
+"v43fa9477": {
+"f": "audio/mavzu-3-5/ru/v43fa9477.mp3",
+"h": "6f2237d393fe",
+"d": 3.77
+},
+"v5f428af1": {
+"f": "audio/mavzu-3-5/ru/v5f428af1.mp3",
+"h": "13390151ddc6",
+"d": 3.62
+},
+"ve1ccfc46": {
+"f": "audio/mavzu-3-5/ru/ve1ccfc46.mp3",
+"h": "ff5ef9c1c300",
+"d": 7.34
+},
+"vb4709ca0": {
+"f": "audio/mavzu-3-5/ru/vb4709ca0.mp3",
+"h": "ae43b8c4659f",
+"d": 13.06
+},
+"vae25a3c0": {
+"f": "audio/mavzu-3-5/ru/vae25a3c0.mp3",
+"h": "fa37e756d0dc",
+"d": 3.02
+},
+"v33e507c9": {
+"f": "audio/mavzu-3-5/ru/v33e507c9.mp3",
+"h": "e56064ce2b8d",
+"d": 3.53
+},
+"v3f181533": {
+"f": "audio/mavzu-3-5/ru/v3f181533.mp3",
+"h": "450c6a4c2325",
+"d": 2.35
+},
+"vea354e89": {
+"f": "audio/mavzu-3-5/ru/vea354e89.mp3",
+"h": "34b5c39cfb00",
+"d": 4.82
+},
+"vb1c559c7": {
+"f": "audio/mavzu-3-5/ru/vb1c559c7.mp3",
+"h": "560618a72fc3",
+"d": 5.78
+},
+"v0f1bfebd": {
+"f": "audio/mavzu-3-5/ru/v0f1bfebd.mp3",
+"h": "f7971dceecf8",
+"d": 14.47
+},
+"v69bfd169": {
+"f": "audio/mavzu-3-5/ru/v69bfd169.mp3",
+"h": "eba14fd381aa",
+"d": 3.55
+},
+"vab4ab6b2": {
+"f": "audio/mavzu-3-5/ru/vab4ab6b2.mp3",
+"h": "c139adda84e6",
+"d": 2.4
+},
+"vdaf1f659": {
+"f": "audio/mavzu-3-5/ru/vdaf1f659.mp3",
+"h": "118bd3a64290",
+"d": 3.65
+},
+"vb80b224a": {
+"f": "audio/mavzu-3-5/ru/vb80b224a.mp3",
+"h": "94632d084751",
+"d": 3.89
+},
+"v6b77b5b8": {
+"f": "audio/mavzu-3-5/ru/v6b77b5b8.mp3",
+"h": "801fde690caf",
+"d": 11.69
+},
+"v7a1b4950": {
+"f": "audio/mavzu-3-5/ru/v7a1b4950.mp3",
+"h": "dc85b6dcfa75",
+"d": 2.59
+},
+"v4c883a7c": {
+"f": "audio/mavzu-3-5/ru/v4c883a7c.mp3",
+"h": "be49a2f2a25d",
+"d": 6.65
+},
+"v0b26050c": {
+"f": "audio/mavzu-3-5/ru/v0b26050c.mp3",
+"h": "00ce2c04c28a",
+"d": 3.31
+},
+"v6aef6208": {
+"f": "audio/mavzu-3-5/ru/v6aef6208.mp3",
+"h": "d11b65eb4959",
+"d": 4.68
+},
+"v20df7a2c": {
+"f": "audio/mavzu-3-5/ru/v20df7a2c.mp3",
+"h": "1387580fdad4",
+"d": 4.27
+},
+"v11073ce5": {
+"f": "audio/mavzu-3-5/ru/v11073ce5.mp3",
+"h": "bdb30c2a9c88",
+"d": 4.32
+},
+"v7fd6d35e": {
+"f": "audio/mavzu-3-5/ru/v7fd6d35e.mp3",
+"h": "ce2a897656e8",
+"d": 5.09
+},
+"vd6f4e676": {
+"f": "audio/mavzu-3-5/ru/vd6f4e676.mp3",
+"h": "65a6e468afd2",
+"d": 3.58
+},
+"vb81d2852": {
+"f": "audio/mavzu-3-5/ru/vb81d2852.mp3",
+"h": "391c8fd6790d",
+"d": 8.59
+},
+"v5daa789c": {
+"f": "audio/mavzu-3-5/ru/v5daa789c.mp3",
+"h": "a42a033082fc",
+"d": 4.42
+},
+"vc3fb5099": {
+"f": "audio/mavzu-3-5/ru/vc3fb5099.mp3",
+"h": "28ea3c302b03",
+"d": 7.73
+},
+"v0d24ab7c": {
+"f": "audio/mavzu-3-5/ru/v0d24ab7c.mp3",
+"h": "5441aa32cca1",
+"d": 7.44
+},
+"vc4391954": {
+"f": "audio/mavzu-3-5/ru/vc4391954.mp3",
+"h": "deac7dcf51f1",
+"d": 6.65
+},
+"v4f9b3eb0": {
+"f": "audio/mavzu-3-5/ru/v4f9b3eb0.mp3",
+"h": "739f5ffcf0f0",
+"d": 6.02
+},
+"va929c894": {
+"f": "audio/mavzu-3-5/ru/va929c894.mp3",
+"h": "d6f0ca244a97",
+"d": 8.93
+},
+"vc77fe0dd": {
+"f": "audio/mavzu-3-5/ru/vc77fe0dd.mp3",
+"h": "50be9b349aa1",
+"d": 8.5
+},
+"v62e1b9a9": {
+"f": "audio/mavzu-3-5/ru/v62e1b9a9.mp3",
+"h": "bb5c256499e0",
+"d": 2.23
+},
+"v2813bbd1": {
+"f": "audio/mavzu-3-5/ru/v2813bbd1.mp3",
+"h": "c0b59fa47fda",
+"d": 4.22
+},
+"v71e3750d": {
+"f": "audio/mavzu-3-5/ru/v71e3750d.mp3",
+"h": "a9def7cc93ab",
+"d": 5.3
+},
+"vc2c7218e": {
+"f": "audio/mavzu-3-5/ru/vc2c7218e.mp3",
+"h": "49f86839d3d8",
+"d": 3.55
+},
+"v9ed49b55": {
+"f": "audio/mavzu-3-5/ru/v9ed49b55.mp3",
+"h": "cf6c3a3c0fb4",
+"d": 3.17
+},
+"v44622aa4": {
+"f": "audio/mavzu-3-5/ru/v44622aa4.mp3",
+"h": "a36d3a636ab7",
+"d": 9.7
+},
+"vf6887e8c": {
+"f": "audio/mavzu-3-5/ru/vf6887e8c.mp3",
+"h": "99e9ca278fb5",
+"d": 9.79
+},
+"v312e2bff": {
+"f": "audio/mavzu-3-5/ru/v312e2bff.mp3",
+"h": "5922472c7409",
+"d": 3.19
+},
+"v622e44fd": {
+"f": "audio/mavzu-3-5/ru/v622e44fd.mp3",
+"h": "a7fc2ed4fe2f",
+"d": 8.11
+},
+"v8460e77e": {
+"f": "audio/mavzu-3-5/ru/v8460e77e.mp3",
+"h": "3706dda36b99",
+"d": 3.84
+},
+"v2f19cc59": {
+"f": "audio/mavzu-3-5/ru/v2f19cc59.mp3",
+"h": "f7224075ddca",
+"d": 7.61
+},
+"vc3f63dba": {
+"f": "audio/mavzu-3-5/ru/vc3f63dba.mp3",
+"h": "744378b780a3",
+"d": 5.54
+},
+"vb4a128d1": {
+"f": "audio/mavzu-3-5/ru/vb4a128d1.mp3",
+"h": "fc38a4b69a1d",
+"d": 7.2
+},
+"v5237c10d": {
+"f": "audio/mavzu-3-5/ru/v5237c10d.mp3",
+"h": "b1dae29a9413",
+"d": 6.7
+},
+"vb685e32c": {
+"f": "audio/mavzu-3-5/ru/vb685e32c.mp3",
+"h": "67d978e6a3c5",
+"d": 7.01
+},
+"v21cb27b5": {
+"f": "audio/mavzu-3-5/ru/v21cb27b5.mp3",
+"h": "c9c04e731ed1",
+"d": 13.15
+},
+"vc99dfbd4": {
+"f": "audio/mavzu-3-5/ru/vc99dfbd4.mp3",
+"h": "d7ab76aabc0e",
+"d": 2.86
+},
+"v7a2b492e": {
+"f": "audio/mavzu-3-5/ru/v7a2b492e.mp3",
+"h": "2376e679ec1c",
+"d": 7.73
+},
+"vd5e957f8": {
+"f": "audio/mavzu-3-5/ru/vd5e957f8.mp3",
+"h": "e11339ea0f58",
+"d": 4.63
+},
+"vb263a135": {
+"f": "audio/mavzu-3-5/ru/vb263a135.mp3",
+"h": "3a4b5f2f9dec",
+"d": 5.42
+},
+"vdcc0ecb6": {
+"f": "audio/mavzu-3-5/ru/vdcc0ecb6.mp3",
+"h": "368f41c4fa9c",
+"d": 5.57
+},
+"v895ac482": {
+"f": "audio/mavzu-3-5/ru/v895ac482.mp3",
+"h": "6626cd16105b",
+"d": 6.29
+},
+"vdf7b4590": {
+"f": "audio/mavzu-3-5/ru/vdf7b4590.mp3",
+"h": "1a8b4aced514",
+"d": 3.0
+},
+"vd7d07ee2": {
+"f": "audio/mavzu-3-5/ru/vd7d07ee2.mp3",
+"h": "41bb26cea622",
+"d": 7.51
+},
+"v89595a23": {
+"f": "audio/mavzu-3-5/ru/v89595a23.mp3",
+"h": "f93141bf2fb4",
+"d": 6.79
+},
+"va05dad93": {
+"f": "audio/mavzu-3-5/ru/va05dad93.mp3",
+"h": "39f99a727fef",
+"d": 7.1
+},
+"v649e2737": {
+"f": "audio/mavzu-3-5/ru/v649e2737.mp3",
+"h": "4ed4614c8091",
+"d": 7.54
+},
+"v76c85504": {
+"f": "audio/mavzu-3-5/ru/v76c85504.mp3",
+"h": "22e34623fe10",
+"d": 2.54
+},
+"v1ec7e4b2": {
+"f": "audio/mavzu-3-5/ru/v1ec7e4b2.mp3",
+"h": "6656118c02dc",
+"d": 7.58
+},
+"v33f8ae47": {
+"f": "audio/mavzu-3-5/ru/v33f8ae47.mp3",
+"h": "db0682c94721",
+"d": 12.0
+},
+"v85f7b0a0": {
+"f": "audio/mavzu-3-5/ru/v85f7b0a0.mp3",
+"h": "d29c559d9900",
+"d": 9.91
+},
+"v2aede8de": {
+"f": "audio/mavzu-3-5/ru/v2aede8de.mp3",
+"h": "78e96f464bc3",
+"d": 8.11
+},
+"v175938a0": {
+"f": "audio/mavzu-3-5/ru/v175938a0.mp3",
+"h": "d1f9a1f1ab27",
+"d": 8.47
+},
+"v964c9b05": {
+"f": "audio/mavzu-3-5/ru/v964c9b05.mp3",
+"h": "d17ab53aa8e5",
+"d": 8.74
+},
+"v5cee8592": {
+"f": "audio/mavzu-3-5/ru/v5cee8592.mp3",
+"h": "69caf922e721",
+"d": 7.75
+},
+"va9e3d4c2": {
+"f": "audio/mavzu-3-5/ru/va9e3d4c2.mp3",
+"h": "a0d5bd63d695",
+"d": 4.56
+},
+"v35071359": {
+"f": "audio/mavzu-3-5/ru/v35071359.mp3",
+"h": "916a4cf74251",
+"d": 6.5
+},
+"v213bd1c4": {
+"f": "audio/mavzu-3-5/ru/v213bd1c4.mp3",
+"h": "020fa0197416",
+"d": 6.1
+},
+"v8fcf8e08": {
+"f": "audio/mavzu-3-5/ru/v8fcf8e08.mp3",
+"h": "1b422a78a082",
+"d": 6.79
+},
+"vea86c8cb": {
+"f": "audio/mavzu-3-5/ru/vea86c8cb.mp3",
+"h": "e8fe2df947ac",
+"d": 11.52
+},
+"v586fcc87": {
+"f": "audio/mavzu-3-5/ru/v586fcc87.mp3",
+"h": "1115eae3b8d4",
+"d": 3.1
+},
+"v60dc0249": {
+"f": "audio/mavzu-3-5/ru/v60dc0249.mp3",
+"h": "798c9c36a30a",
+"d": 12.55
+},
+"v68dbb4c1": {
+"f": "audio/mavzu-3-5/ru/v68dbb4c1.mp3",
+"h": "fbb4855df533",
+"d": 3.94
+},
+"v24cc1105": {
+"f": "audio/mavzu-3-5/ru/v24cc1105.mp3",
+"h": "6bace6a99e3e",
+"d": 7.08
+},
+"vf4cb8b46": {
+"f": "audio/mavzu-3-5/ru/vf4cb8b46.mp3",
+"h": "8e73cc533286",
+"d": 8.38
+},
+"v12889640": {
+"f": "audio/mavzu-3-5/ru/v12889640.mp3",
+"h": "aa564ca4f29a",
+"d": 6.79
+},
+"vd879bbe9": {
+"f": "audio/mavzu-3-5/ru/vd879bbe9.mp3",
+"h": "df0a56d936b2",
+"d": 2.93
+},
+"vdfbc3133": {
+"f": "audio/mavzu-3-5/ru/vdfbc3133.mp3",
+"h": "6a69f482162a",
+"d": 10.75
+},
+"v67042fab": {
+"f": "audio/mavzu-3-5/ru/v67042fab.mp3",
+"h": "67e78269d7b6",
+"d": 8.47
+},
+"vf812e608": {
+"f": "audio/mavzu-3-5/ru/vf812e608.mp3",
+"h": "3b2434cc0d39",
+"d": 6.31
+},
+"v72cbed88": {
+"f": "audio/mavzu-3-5/ru/v72cbed88.mp3",
+"h": "288d5ccb6cfd",
+"d": 9.43
+},
+"va1d5ac6f": {
+"f": "audio/mavzu-3-5/ru/va1d5ac6f.mp3",
+"h": "d3daee176d3a",
+"d": 3.79
+},
+"v9bfa3aa1": {
+"f": "audio/mavzu-3-5/ru/v9bfa3aa1.mp3",
+"h": "c3fe4dd1bc15",
+"d": 12.07
+},
+"v01361f86": {
+"f": "audio/mavzu-3-5/ru/v01361f86.mp3",
+"h": "d9cf5cecc2df",
+"d": 6.36
+},
+"v2233fbb1": {
+"f": "audio/mavzu-3-5/ru/v2233fbb1.mp3",
+"h": "9cf7b6c8fe89",
+"d": 6.86
+},
+"v212f6956": {
+"f": "audio/mavzu-3-5/ru/v212f6956.mp3",
+"h": "977dcda4a134",
+"d": 3.91
+},
+"vb5f076b7": {
+"f": "audio/mavzu-3-5/ru/vb5f076b7.mp3",
+"h": "ee32f5ac659f",
+"d": 9.07
+},
+"va5819277": {
+"f": "audio/mavzu-3-5/ru/va5819277.mp3",
+"h": "3ede410a57fc",
+"d": 4.25
+},
+"v8ce8bc73": {
+"f": "audio/mavzu-3-5/ru/v8ce8bc73.mp3",
+"h": "56b69c9835f0",
+"d": 6.1
+},
+"v2939af92": {
+"f": "audio/mavzu-3-5/ru/v2939af92.mp3",
+"h": "0b5ba64fec12",
+"d": 6.14
+},
+"v0d75e245": {
+"f": "audio/mavzu-3-5/ru/v0d75e245.mp3",
+"h": "12db3e2b7d72",
+"d": 6.7
+},
+"v0c0b3138": {
+"f": "audio/mavzu-3-5/ru/v0c0b3138.mp3",
+"h": "9988872a996f",
+"d": 4.78
+},
+"vf2fb1dea": {
+"f": "audio/mavzu-3-5/ru/vf2fb1dea.mp3",
+"h": "d168cc93d7a5",
+"d": 7.94
+},
+"v2be6683d": {
+"f": "audio/mavzu-3-5/ru/v2be6683d.mp3",
+"h": "29fa51865a73",
+"d": 4.54
+},
+"vbeaff7a3": {
+"f": "audio/mavzu-3-5/ru/vbeaff7a3.mp3",
+"h": "5ebd2e9c733f",
+"d": 6.05
+},
+"v6e5b561b": {
+"f": "audio/mavzu-3-5/ru/v6e5b561b.mp3",
+"h": "22f99b64beb6",
+"d": 7.44
+},
+"v1e0a5b16": {
+"f": "audio/mavzu-3-5/ru/v1e0a5b16.mp3",
+"h": "46f87ec5a872",
+"d": 6.96
+},
+"v8a3b6937": {
+"f": "audio/mavzu-3-5/ru/v8a3b6937.mp3",
+"h": "3e8c52570f2c",
+"d": 10.18
+},
+"v9cbf9210": {
+"f": "audio/mavzu-3-5/ru/v9cbf9210.mp3",
+"h": "d21323a5cc57",
+"d": 3.62
+},
+"v0c40ddd2": {
+"f": "audio/mavzu-3-5/ru/v0c40ddd2.mp3",
+"h": "285d183bf3da",
+"d": 8.95
+},
+"vd5a15747": {
+"f": "audio/mavzu-3-5/ru/vd5a15747.mp3",
+"h": "4ef4cce189c5",
+"d": 7.08
+},
+"vd898b93a": {
+"f": "audio/mavzu-3-5/ru/vd898b93a.mp3",
+"h": "17c7d0de648c",
+"d": 6.17
+},
+"v670ff701": {
+"f": "audio/mavzu-3-5/ru/v670ff701.mp3",
+"h": "e2dcd89047e8",
+"d": 6.74
+},
+"v03ffc964": {
+"f": "audio/mavzu-3-5/ru/v03ffc964.mp3",
+"h": "ba5d0f3a2133",
+"d": 2.78
+},
+"v778fdff6": {
+"f": "audio/mavzu-3-5/ru/v778fdff6.mp3",
+"h": "09df6caaa109",
+"d": 9.38
+},
+"v9dbde705": {
+"f": "audio/mavzu-3-5/ru/v9dbde705.mp3",
+"h": "099f26e86881",
+"d": 3.94
+},
+"v40fba1a4": {
+"f": "audio/mavzu-3-5/ru/v40fba1a4.mp3",
+"h": "8231b4b92f0b",
+"d": 5.86
+},
+"v1e28ff41": {
+"f": "audio/mavzu-3-5/ru/v1e28ff41.mp3",
+"h": "4abb06a463ba",
+"d": 6.14
+},
+"v2be8bd4e": {
+"f": "audio/mavzu-3-5/ru/v2be8bd4e.mp3",
+"h": "c371d52cbaad",
+"d": 6.65
+},
+"v7a1e09f4": {
+"f": "audio/mavzu-3-5/ru/v7a1e09f4.mp3",
+"h": "6b6eff93fc4c",
+"d": 7.39
+},
+"vce434eda": {
+"f": "audio/mavzu-3-5/ru/vce434eda.mp3",
+"h": "92b0a8e2a13a",
+"d": 3.1
+},
+"ve21a7d6c": {
+"f": "audio/mavzu-3-5/ru/ve21a7d6c.mp3",
+"h": "a4f2e121d4df",
+"d": 8.4
+},
+"v09010dc6": {
+"f": "audio/mavzu-3-5/ru/v09010dc6.mp3",
+"h": "68cd338a0afa",
+"d": 7.51
+},
+"v25f7875b": {
+"f": "audio/mavzu-3-5/ru/v25f7875b.mp3",
+"h": "e5c86bf0bea1",
+"d": 8.02
+},
+"vb2af35f2": {
+"f": "audio/mavzu-3-5/ru/vb2af35f2.mp3",
+"h": "06a6c9da21e7",
+"d": 11.38
+},
+"v2085cf94": {
+"f": "audio/mavzu-3-5/ru/v2085cf94.mp3",
+"h": "9fe767406295",
+"d": 11.06
+},
+"vd123c3c2": {
+"f": "audio/mavzu-3-5/ru/vd123c3c2.mp3",
+"h": "d16254aa2c4e",
+"d": 7.03
+},
+"vaa5537de": {
+"f": "audio/mavzu-3-5/ru/vaa5537de.mp3",
+"h": "2dcdb09b6e4b",
+"d": 7.37
+},
+"v46ef32a3": {
+"f": "audio/mavzu-3-5/ru/v46ef32a3.mp3",
+"h": "3bde0d855761",
+"d": 4.82
+},
+"v480d3e68": {
+"f": "audio/mavzu-3-5/ru/v480d3e68.mp3",
+"h": "c56465f56b4d",
+"d": 9.67
+},
+"v6d27bb78": {
+"f": "audio/mavzu-3-5/ru/v6d27bb78.mp3",
+"h": "b71233b4a220",
+"d": 3.22
+},
+"v6dc07f92": {
+"f": "audio/mavzu-3-5/ru/v6dc07f92.mp3",
+"h": "19a177f7171d",
+"d": 3.65
+},
+"ve12334fd": {
+"f": "audio/mavzu-3-5/ru/ve12334fd.mp3",
+"h": "db74edf81af3",
+"d": 9.34
+},
+"vcbfe6ea9": {
+"f": "audio/mavzu-3-5/ru/vcbfe6ea9.mp3",
+"h": "386191e2bba1",
+"d": 2.64
+},
+"vac8f43e8": {
+"f": "audio/mavzu-3-5/ru/vac8f43e8.mp3",
+"h": "1a1727e50c28",
+"d": 2.83
+},
+"v4b33fbe2": {
+"f": "audio/mavzu-3-5/ru/v4b33fbe2.mp3",
+"h": "48e7c21ade9b",
+"d": 5.38
+},
+"vb8e28fd8": {
+"f": "audio/mavzu-3-5/ru/vb8e28fd8.mp3",
+"h": "de0f55128010",
+"d": 13.34
+},
+"v75535218": {
+"f": "audio/mavzu-3-5/ru/v75535218.mp3",
+"h": "bec4a1c3b787",
+"d": 18.5
+},
+"vf77224d9": {
+"f": "audio/mavzu-3-5/ru/vf77224d9.mp3",
+"h": "458d83acfbec",
+"d": 18.31
+},
+"v09dfd5e0": {
+"f": "audio/mavzu-3-5/ru/v09dfd5e0.mp3",
+"h": "bf65ab50f9b2",
+"d": 18.58
+},
+"vec05372f": {
+"f": "audio/mavzu-3-5/ru/vec05372f.mp3",
+"h": "4cc32e28981a",
+"d": 8.98
+},
+"v8d7f10f2": {
+"f": "audio/mavzu-3-5/ru/v8d7f10f2.mp3",
+"h": "0be47502767b",
+"d": 20.52
+},
+"v5c99d191": {
+"f": "audio/mavzu-3-5/ru/v5c99d191.mp3",
+"h": "a8a40ae0bcd3",
+"d": 10.82
+},
+"v4a8e326f": {
+"f": "audio/mavzu-3-5/ru/v4a8e326f.mp3",
+"h": "afc0993c083e",
+"d": 5.18
+},
+"vda04e968": {
+"f": "audio/mavzu-3-5/ru/vda04e968.mp3",
+"h": "999f5816f2ee",
+"d": 9.96
+},
+"vc26a99e1": {
+"f": "audio/mavzu-3-5/ru/vc26a99e1.mp3",
+"h": "d6b762ecaca1",
+"d": 9.17
+},
+"vd26f81b4": {
+"f": "audio/mavzu-3-5/ru/vd26f81b4.mp3",
+"h": "4423f7b8dfef",
+"d": 6.02
+},
+"vfcdad764": {
+"f": "audio/mavzu-3-5/ru/vfcdad764.mp3",
+"h": "e6dc3eea3b26",
+"d": 7.94
+},
+"v617427a8": {
+"f": "audio/mavzu-3-5/ru/v617427a8.mp3",
+"h": "ebf83f062732",
+"d": 7.73
+},
+"v658435b2": {
+"f": "audio/mavzu-3-5/ru/v658435b2.mp3",
+"h": "9f2eb010423e",
+"d": 7.34
+},
+"vdfbc6939": {
+"f": "audio/mavzu-3-5/ru/vdfbc6939.mp3",
+"h": "d5d8f2ddee45",
+"d": 12.24
+},
+"v15f9cf40": {
+"f": "audio/mavzu-3-5/ru/v15f9cf40.mp3",
+"h": "efd6f0c819eb",
+"d": 7.34
+},
+"vdb7c7a61": {
+"f": "audio/mavzu-3-5/ru/vdb7c7a61.mp3",
+"h": "45d4ed1a082e",
+"d": 6.34
+},
+"vf1fa8170": {
+"f": "audio/mavzu-3-5/ru/vf1fa8170.mp3",
+"h": "33854eb60e3d",
+"d": 6.91
+},
+"v6252d385": {
+"f": "audio/mavzu-3-5/ru/v6252d385.mp3",
+"h": "0fb7f1bb9b99",
+"d": 7.61
+},
+"va01665a0": {
+"f": "audio/mavzu-3-5/ru/va01665a0.mp3",
+"h": "0f6f4863a374",
+"d": 6.7
+},
+"v202563b5": {
+"f": "audio/mavzu-3-5/ru/v202563b5.mp3",
+"h": "d0e13f36d214",
+"d": 8.23
+},
+"v47860f02": {
+"f": "audio/mavzu-3-5/ru/v47860f02.mp3",
+"h": "b03a251fd922",
+"d": 8.4
+},
+"v183b9485": {
+"f": "audio/mavzu-3-5/ru/v183b9485.mp3",
+"h": "3722d7e22abf",
+"d": 7.46
+},
+"v62c0fc19": {
+"f": "audio/mavzu-3-5/ru/v62c0fc19.mp3",
+"h": "c9b47883666d",
+"d": 8.9
+},
+"v8d1b460a": {
+"f": "audio/mavzu-3-5/ru/v8d1b460a.mp3",
+"h": "b7080bee504c",
+"d": 5.9
+},
+"v1967007d": {
+"f": "audio/mavzu-3-5/ru/v1967007d.mp3",
+"h": "333465759450",
+"d": 7.25
+},
+"v90b50930": {
+"f": "audio/mavzu-3-5/ru/v90b50930.mp3",
+"h": "ba8842de4c3c",
+"d": 5.3
+},
+"vf566c355": {
+"f": "audio/mavzu-3-5/ru/vf566c355.mp3",
+"h": "766ff20ba115",
+"d": 6.41
+},
+"v330f7a1b": {
+"f": "audio/mavzu-3-5/ru/v330f7a1b.mp3",
+"h": "80972c10c9dd",
+"d": 6.22
+},
+"v13658328": {
+"f": "audio/mavzu-3-5/ru/v13658328.mp3",
+"h": "8bfc4eb96a5f",
+"d": 7.8
+},
+"v8d26ea03": {
+"f": "audio/mavzu-3-5/ru/v8d26ea03.mp3",
+"h": "e47adf7645f7",
+"d": 8.11
+},
+"v32a0506e": {
+"f": "audio/mavzu-3-5/ru/v32a0506e.mp3",
+"h": "18da1b5505a7",
+"d": 8.02
+},
+"vbc622561": {
+"f": "audio/mavzu-3-5/ru/vbc622561.mp3",
+"h": "48fd605b0351",
+"d": 8.23
+},
+"v7f381ed8": {
+"f": "audio/mavzu-3-5/ru/v7f381ed8.mp3",
+"h": "b013aac88748",
+"d": 9.17
+},
+"va39f2e85": {
+"f": "audio/mavzu-3-5/ru/va39f2e85.mp3",
+"h": "8a90e262ba71",
+"d": 8.26
+},
+"v85fdb65a": {
+"f": "audio/mavzu-3-5/ru/v85fdb65a.mp3",
+"h": "6803f0ec46b8",
+"d": 7.58
+},
+"v16e08c6e": {
+"f": "audio/mavzu-3-5/ru/v16e08c6e.mp3",
+"h": "bb1abde97796",
+"d": 13.75
+},
+"vc501365d": {
+"f": "audio/mavzu-3-5/ru/vc501365d.mp3",
+"h": "7ab57578d44f",
+"d": 12.94
+},
+"v87bcfafd": {
+"f": "audio/mavzu-3-5/ru/v87bcfafd.mp3",
+"h": "248bc0c64ac0",
+"d": 10.97
+},
+"vf0c9a75f": {
+"f": "audio/mavzu-3-5/ru/vf0c9a75f.mp3",
+"h": "5b4001a0c5f1",
+"d": 10.82
+},
+"v60f7135b": {
+"f": "audio/mavzu-3-5/ru/v60f7135b.mp3",
+"h": "b88610e80579",
+"d": 9.74
+},
+"v5ff39820": {
+"f": "audio/mavzu-3-5/ru/v5ff39820.mp3",
+"h": "3df2517f9c1a",
+"d": 4.42
+},
+"va933f691": {
+"f": "audio/mavzu-3-5/ru/va933f691.mp3",
+"h": "82699e76588c",
+"d": 6.6
+},
+"v87a39677": {
+"f": "audio/mavzu-3-5/ru/v87a39677.mp3",
+"h": "7fe62df47a15",
+"d": 12.86
+},
+"ve3bb25e7": {
+"f": "audio/mavzu-3-5/ru/ve3bb25e7.mp3",
+"h": "e21b480cd8b5",
+"d": 17.28
+},
+"v38c8e79f": {
+"f": "audio/mavzu-3-5/ru/v38c8e79f.mp3",
+"h": "2c2cb60cb5ba",
+"d": 10.78
+},
+"v7bb0ff61": {
+"f": "audio/mavzu-3-5/ru/v7bb0ff61.mp3",
+"h": "aaeaa47a3732",
+"d": 3.43
+},
+"vf99f8a99": {
+"f": "audio/mavzu-3-5/ru/vf99f8a99.mp3",
+"h": "c815fdaa9771",
+"d": 7.82
+},
+"v71dad81f": {
+"f": "audio/mavzu-3-5/ru/v71dad81f.mp3",
+"h": "b5bac9b7acfc",
+"d": 15.72
+},
+"v6f3b0d99": {
+"f": "audio/mavzu-3-5/ru/v6f3b0d99.mp3",
+"h": "8ce34b648c06",
+"d": 21.58
+},
+"v66f9ba4d": {
+"f": "audio/mavzu-3-5/ru/v66f9ba4d.mp3",
+"h": "7d194d707734",
+"d": 15.34
+},
+"v7d34d943": {
+"f": "audio/mavzu-3-5/ru/v7d34d943.mp3",
+"h": "f00b3a707b5b",
+"d": 29.9
+},
+"v8b2140fd": {
+"f": "audio/mavzu-3-5/ru/v8b2140fd.mp3",
+"h": "2ea1590c56ff",
+"d": 2.62
+},
+"v7a89a411": {
+"f": "audio/mavzu-3-5/ru/v7a89a411.mp3",
+"h": "9e5a35849153",
+"d": 4.99
+},
+"ve8bb6e25": {
+"f": "audio/mavzu-3-5/ru/ve8bb6e25.mp3",
+"h": "3fa544d5fa8a",
+"d": 6.7
+},
+"vefc8bf93": {
+"f": "audio/mavzu-3-5/ru/vefc8bf93.mp3",
+"h": "c8ed09f16dc3",
+"d": 8.5
+},
+"v1c6870f1": {
+"f": "audio/mavzu-3-5/ru/v1c6870f1.mp3",
+"h": "082666c46453",
+"d": 6.6
+},
+"vb35806c0": {
+"f": "audio/mavzu-3-5/ru/vb35806c0.mp3",
+"h": "0a79456a428f",
+"d": 9.07
+},
+"v58b66871": {
+"f": "audio/mavzu-3-5/ru/v58b66871.mp3",
+"h": "858072b5cf61",
+"d": 2.57
+},
+"va8456447": {
+"f": "audio/mavzu-3-5/ru/va8456447.mp3",
+"h": "7d00537630c4",
+"d": 11.66
+}
+}
+}

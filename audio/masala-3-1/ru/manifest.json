@@ -1,6 +1,11 @@
 {
 "voice": "ru-RU-DmitryNeural",
 "items": {
+"va5bc2705": {
+"f": "audio/masala-3-1/ru/va5bc2705.mp3",
+"h": "1280332bf4f5",
+"d": 5.02
+},
 "va32096c8": {
 "f": "audio/masala-3-1/ru/va32096c8.mp3",
 "h": "01774ee20ed6",
@@ -90,6 +95,11 @@
 "f": "audio/masala-3-1/ru/v6fc66839.mp3",
 "h": "eb5b3f209e56",
 "d": 3.65
+},
+"v8a0579bc": {
+"f": "audio/masala-3-1/ru/v8a0579bc.mp3",
+"h": "6f8de71f4da9",
+"d": 9.22
 },
 "vb06faafb": {
 "f": "audio/masala-3-1/ru/vb06faafb.mp3",
@@ -291,6 +301,11 @@
 "h": "e007531c3e6e",
 "d": 8.9
 },
+"vc0a49495": {
+"f": "audio/masala-3-1/ru/vc0a49495.mp3",
+"h": "0e5b23e4d315",
+"d": 6.38
+},
 "v84f83a3d": {
 "f": "audio/masala-3-1/ru/v84f83a3d.mp3",
 "h": "db8a6ee830d4",
@@ -301,6 +316,11 @@
 "h": "e885c273e021",
 "d": 14.86
 },
+"v1a565e8c": {
+"f": "audio/masala-3-1/ru/v1a565e8c.mp3",
+"h": "d8cab74671e7",
+"d": 5.66
+},
 "v0bbae99c": {
 "f": "audio/masala-3-1/ru/v0bbae99c.mp3",
 "h": "440d716bb597",
@@ -310,6 +330,11 @@
 "f": "audio/masala-3-1/ru/vf7f73d76.mp3",
 "h": "cb352d3000b1",
 "d": 5.9
+},
+"va4fdc31b": {
+"f": "audio/masala-3-1/ru/va4fdc31b.mp3",
+"h": "52e16b3b8298",
+"d": 17.54
 },
 "vdf22149a": {
 "f": "audio/masala-3-1/ru/vdf22149a.mp3",
