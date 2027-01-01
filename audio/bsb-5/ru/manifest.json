@@ -21,6 +21,16 @@
 "h": "85d27e51cb6d",
 "d": 8.86
 },
+"v11aea560": {
+"f": "audio/bsb-5/ru/v11aea560.mp3",
+"h": "1dcc50c6d3d5",
+"d": 2.06
+},
+"v42535fb2": {
+"f": "audio/bsb-5/ru/v42535fb2.mp3",
+"h": "a22cfbce7c9e",
+"d": 2.64
+},
 "v08c0f9ed": {
 "f": "audio/bsb-5/ru/v08c0f9ed.mp3",
 "h": "ef733e243ae2",
@@ -36,10 +46,25 @@
 "h": "a2fbf2a5038a",
 "d": 7.97
 },
+"vca80383c": {
+"f": "audio/bsb-5/ru/vca80383c.mp3",
+"h": "17674e58245a",
+"d": 10.22
+},
+"ved0557a8": {
+"f": "audio/bsb-5/ru/ved0557a8.mp3",
+"h": "f1a7dc0aba58",
+"d": 2.59
+},
 "vb5fd6fc9": {
 "f": "audio/bsb-5/ru/vb5fd6fc9.mp3",
 "h": "388644b7edaa",
 "d": 2.9
+},
+"v21e9f0ed": {
+"f": "audio/bsb-5/ru/v21e9f0ed.mp3",
+"h": "3a8dedb19b86",
+"d": 2.69
 },
 "v6ca6a27e": {
 "f": "audio/bsb-5/ru/v6ca6a27e.mp3",
@@ -56,10 +81,25 @@
 "h": "f08ba9fc1b4e",
 "d": 7.15
 },
+"v3ead82b3": {
+"f": "audio/bsb-5/ru/v3ead82b3.mp3",
+"h": "a51c592767c4",
+"d": 2.78
+},
+"vc8142993": {
+"f": "audio/bsb-5/ru/vc8142993.mp3",
+"h": "c3a64140d1f2",
+"d": 4.1
+},
 "v3eed4793": {
 "f": "audio/bsb-5/ru/v3eed4793.mp3",
 "h": "41cd11bece6f",
 "d": 3.43
+},
+"v43a45b78": {
+"f": "audio/bsb-5/ru/v43a45b78.mp3",
+"h": "a689c640d891",
+"d": 4.25
 },
 "vfa1fb6b2": {
 "f": "audio/bsb-5/ru/vfa1fb6b2.mp3",
@@ -81,10 +121,20 @@
 "h": "3cd8152c51fc",
 "d": 3.0
 },
+"v4557a7d6": {
+"f": "audio/bsb-5/ru/v4557a7d6.mp3",
+"h": "7fcd2146594c",
+"d": 2.42
+},
 "v241a086c": {
 "f": "audio/bsb-5/ru/v241a086c.mp3",
 "h": "2d2d5acd43f2",
 "d": 3.05
+},
+"vab074cfb": {
+"f": "audio/bsb-5/ru/vab074cfb.mp3",
+"h": "a4586ce86162",
+"d": 9.41
 },
 "vf6963e4e": {
 "f": "audio/bsb-5/ru/vf6963e4e.mp3",
@@ -95,6 +145,21 @@
 "f": "audio/bsb-5/ru/vce7f568b.mp3",
 "h": "554cfd35489e",
 "d": 3.05
+},
+"vb6d62541": {
+"f": "audio/bsb-5/ru/vb6d62541.mp3",
+"h": "1befe2ce3be2",
+"d": 3.46
+},
+"vbd85c7e0": {
+"f": "audio/bsb-5/ru/vbd85c7e0.mp3",
+"h": "b62aadeaa23c",
+"d": 3.17
+},
+"vcdf89ebc": {
+"f": "audio/bsb-5/ru/vcdf89ebc.mp3",
+"h": "40590be9d31c",
+"d": 4.87
 },
 "v7e71180e": {
 "f": "audio/bsb-5/ru/v7e71180e.mp3",
@@ -146,15 +211,45 @@
 "h": "5efe098ac0cc",
 "d": 3.14
 },
+"v4df51614": {
+"f": "audio/bsb-5/ru/v4df51614.mp3",
+"h": "2a9a90e8a5c5",
+"d": 3.5
+},
 "v64a26a2f": {
 "f": "audio/bsb-5/ru/v64a26a2f.mp3",
 "h": "8d92a0e573f8",
 "d": 3.22
 },
+"v69fbfe42": {
+"f": "audio/bsb-5/ru/v69fbfe42.mp3",
+"h": "af595fd2dfe9",
+"d": 7.2
+},
 "ve5a65782": {
 "f": "audio/bsb-5/ru/ve5a65782.mp3",
 "h": "112dbdb90dfb",
 "d": 10.2
+},
+"v245e8a25": {
+"f": "audio/bsb-5/ru/v245e8a25.mp3",
+"h": "64fda7f48e11",
+"d": 4.03
+},
+"vf0e2f7a6": {
+"f": "audio/bsb-5/ru/vf0e2f7a6.mp3",
+"h": "13be7b576757",
+"d": 3.96
+},
+"v915d6477": {
+"f": "audio/bsb-5/ru/v915d6477.mp3",
+"h": "ca0130c4efe7",
+"d": 3.53
+},
+"vc090723e": {
+"f": "audio/bsb-5/ru/vc090723e.mp3",
+"h": "de59ad2a135e",
+"d": 4.03
 },
 "vfbad61c3": {
 "f": "audio/bsb-5/ru/vfbad61c3.mp3",
@@ -201,6 +296,16 @@
 "h": "bfb19f538d4d",
 "d": 11.4
 },
+"v3ef59a25": {
+"f": "audio/bsb-5/ru/v3ef59a25.mp3",
+"h": "28d30514d1c3",
+"d": 10.58
+},
+"vd69217b3": {
+"f": "audio/bsb-5/ru/vd69217b3.mp3",
+"h": "55d7f949da4a",
+"d": 3.96
+},
 "v4f6ac316": {
 "f": "audio/bsb-5/ru/v4f6ac316.mp3",
 "h": "930ccf6187cc",
@@ -220,6 +325,21 @@
 "f": "audio/bsb-5/ru/va6aa82a3.mp3",
 "h": "7b32ed9fe4c6",
 "d": 6.96
+},
+"vbf74cc36": {
+"f": "audio/bsb-5/ru/vbf74cc36.mp3",
+"h": "fad984d5c196",
+"d": 4.13
+},
+"vd0778f6e": {
+"f": "audio/bsb-5/ru/vd0778f6e.mp3",
+"h": "86d0bd61ae2e",
+"d": 5.4
+},
+"v72034dff": {
+"f": "audio/bsb-5/ru/v72034dff.mp3",
+"h": "da31c75cc359",
+"d": 7.2
 },
 "v7202bef1": {
 "f": "audio/bsb-5/ru/v7202bef1.mp3",
